@@ -1,0 +1,66 @@
+{
+  "counts": {
+    "patches": 2,
+    "sources": 1,
+    "total": 3
+  },
+  "items": [
+    {
+      "dst_name": "lockdev-1.0.4.20111007git.tar.gz",
+      "gost12": "dbf3d846ea16376cf1003d599caa530711211f7d544f6364742c6035df4d7154",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "lockdev-1.0.4.20111007git.tar.gz",
+      "remote_url": null,
+      "sha256": "4756da0f61ec7b069097b12d5623e2266f2ff17501ee785346c300e6b8eda467",
+      "size": 31494,
+      "token": "lockdev-1.0.4.20111007git.tar.gz",
+      "wanted": "lockdev-1.0.4.20111007git.tar.gz"
+    },
+    {
+      "dst_name": "lockdev-euidaccess.patch",
+      "gost12": "97f0ef014970085fddc42d3ce9941d686735bf880b5f8f37d9fe60c04144dc97",
+      "index": 1,
+      "kind": "Patch",
+      "pool_path": "lockdev-euidaccess.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/lockdev/raw/rawhide/f/lockdev-euidaccess.patch",
+      "sha256": "0b590a74f82c396be6af108605ab8bc8662863ded7540c49287e5adf848e40b0",
+      "size": 2732,
+      "token": "https://src.fedoraproject.org/rpms/lockdev/raw/rawhide/f/lockdev-euidaccess.patch",
+      "wanted": "lockdev-euidaccess.patch"
+    },
+    {
+      "dst_name": "0001-major-and-minor-functions-moved-to-sysmacros.h.patch",
+      "gost12": "2c60e142a4ea79f90dbdcd1d7e575c78403755d3521970118a7e249dc3eeb903",
+      "index": 2,
+      "kind": "Patch",
+      "pool_path": "0001-major-and-minor-functions-moved-to-sysmacros.h.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/lockdev/raw/rawhide/f/0001-major-and-minor-functions-moved-to-sysmacros.h.patch",
+      "sha256": "83c865e2ce676df695f5457511f23a39c0ae431bba0a8ba7819566faa07a2455",
+      "size": 1747,
+      "token": "https://src.fedoraproject.org/rpms/lockdev/raw/rawhide/f/0001-major-and-minor-functions-moved-to-sysmacros.h.patch",
+      "wanted": "0001-major-and-minor-functions-moved-to-sysmacros.h.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "lockdev",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.0.4-1",
+    "name": "lockdev",
+    "release": "1",
+    "version": "1.0.4"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "lockdev.spec",
+    "gost12": "a2cc2dc75131a3283a77ef3a741222d0a55a0c18759005a2f8502fdb3ce90b4a",
+    "preprocessed_sha256": "1702e4d64e520200901c2356f665dd37907ea29f8991dc90eaf394e25dbd8ce5",
+    "sha256": "bdeaab41ee6a09d37bec0fd2df350f4a7354e540399f6f6edbc309611b095373"
+  }
+}

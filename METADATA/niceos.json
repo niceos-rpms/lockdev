@@ -1,0 +1,129 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:lockdev:lockdev:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "autoconf",
+      "automake",
+      "libtool",
+      "make",
+      "perl",
+      "perl(ExtUtils::MakeMaker)",
+      "systemd"
+    ],
+    "Requires": [
+      "lockdev = 1.0.4-1",
+      "systemd"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/lockdev@1.0.4-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "416356c037c60f2994d99d2f615704f1b5ff69080ba8c0b622b6d78b5083cf98",
+  "metadata_format": 2,
+  "package_dir": "lockdev",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/lockdev.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "lockdev-1.0.4.20111007git.tar.gz",
+        "gost12": "dbf3d846ea16376cf1003d599caa530711211f7d544f6364742c6035df4d7154",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "lockdev-1.0.4.20111007git.tar.gz",
+        "remote_url": null,
+        "sha256": "4756da0f61ec7b069097b12d5623e2266f2ff17501ee785346c300e6b8eda467",
+        "size": 31494,
+        "token": "lockdev-1.0.4.20111007git.tar.gz",
+        "wanted": "lockdev-1.0.4.20111007git.tar.gz"
+      },
+      {
+        "dst_name": "lockdev-euidaccess.patch",
+        "gost12": "97f0ef014970085fddc42d3ce9941d686735bf880b5f8f37d9fe60c04144dc97",
+        "index": 1,
+        "kind": "Patch",
+        "pool_path": "lockdev-euidaccess.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/lockdev/raw/rawhide/f/lockdev-euidaccess.patch",
+        "sha256": "0b590a74f82c396be6af108605ab8bc8662863ded7540c49287e5adf848e40b0",
+        "size": 2732,
+        "token": "https://src.fedoraproject.org/rpms/lockdev/raw/rawhide/f/lockdev-euidaccess.patch",
+        "wanted": "lockdev-euidaccess.patch"
+      },
+      {
+        "dst_name": "0001-major-and-minor-functions-moved-to-sysmacros.h.patch",
+        "gost12": "2c60e142a4ea79f90dbdcd1d7e575c78403755d3521970118a7e249dc3eeb903",
+        "index": 2,
+        "kind": "Patch",
+        "pool_path": "0001-major-and-minor-functions-moved-to-sysmacros.h.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/lockdev/raw/rawhide/f/0001-major-and-minor-functions-moved-to-sysmacros.h.patch",
+        "sha256": "83c865e2ce676df695f5457511f23a39c0ae431bba0a8ba7819566faa07a2455",
+        "size": 1747,
+        "token": "https://src.fedoraproject.org/rpms/lockdev/raw/rawhide/f/0001-major-and-minor-functions-moved-to-sysmacros.h.patch",
+        "wanted": "0001-major-and-minor-functions-moved-to-sysmacros.h.patch"
+      }
+    ],
+    "patches_total": 2,
+    "sources_total": 1,
+    "total": 3
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.0.4-1",
+    "gost12": "a2cc2dc75131a3283a77ef3a741222d0a55a0c18759005a2f8502fdb3ce90b4a",
+    "license": "LGPL-2.1-or-later",
+    "name_tag": "lockdev",
+    "preprocessed_sha256": "1702e4d64e520200901c2356f665dd37907ea29f8991dc90eaf394e25dbd8ce5",
+    "release": "1",
+    "sha256": "bdeaab41ee6a09d37bec0fd2df350f4a7354e540399f6f6edbc309611b095373",
+    "summary": "A library for locking devices",
+    "url": "https://alioth.debian.org/projects/lockdev/",
+    "version": "1.0.4"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "alioth.debian.org",
+      "src.fedoraproject.org"
+    ]
+  }
+}

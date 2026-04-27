@@ -1,0 +1,65 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "lockdev",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.0.4-1",
+        "old": "1.0.4-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "lockdev",
+        "old": "lockdev"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.0.4",
+        "old": "1.0.4"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 3,
+      "old_total": 3,
+      "removed": [],
+      "unchanged": [
+        "0001-major-and-minor-functions-moved-to-sysmacros.h.patch",
+        "lockdev-1.0.4.20111007git.tar.gz",
+        "lockdev-euidaccess.patch"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "bdeaab41ee6a09d37bec0fd2df350f4a7354e540399f6f6edbc309611b095373",
+      "exists_in_core": true,
+      "new_sha256": "bdeaab41ee6a09d37bec0fd2df350f4a7354e540399f6f6edbc309611b095373",
+      "old_lock_sha256": "bdeaab41ee6a09d37bec0fd2df350f4a7354e540399f6f6edbc309611b095373"
+    },
+    "spec_file": "lockdev.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "lockdev",
+  "run_id": "20260427T175349Z"
+}

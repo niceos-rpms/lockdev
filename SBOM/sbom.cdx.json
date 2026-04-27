@@ -1,0 +1,174 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://alioth.debian.org/projects/lockdev/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "lockdev",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "lockdev"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.0.4-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "bdeaab41ee6a09d37bec0fd2df350f4a7354e540399f6f6edbc309611b095373"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "416356c037c60f2994d99d2f615704f1b5ff69080ba8c0b622b6d78b5083cf98"
+        }
+      ],
+      "purl": "pkg:rpm/lockdev@1.0.4-1",
+      "type": "library",
+      "version": "1.0.4-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4756da0f61ec7b069097b12d5623e2266f2ff17501ee785346c300e6b8eda467"
+        }
+      ],
+      "name": "lockdev-1.0.4.20111007git.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "lockdev-1.0.4.20111007git.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "lockdev-1.0.4.20111007git.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0b590a74f82c396be6af108605ab8bc8662863ded7540c49287e5adf848e40b0"
+        }
+      ],
+      "name": "lockdev-euidaccess.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/lockdev/raw/rawhide/f/lockdev-euidaccess.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "lockdev-euidaccess.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "83c865e2ce676df695f5457511f23a39c0ae431bba0a8ba7819566faa07a2455"
+        }
+      ],
+      "name": "0001-major-and-minor-functions-moved-to-sysmacros.h.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/lockdev/raw/rawhide/f/0001-major-and-minor-functions-moved-to-sysmacros.h.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "0001-major-and-minor-functions-moved-to-sysmacros.h.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://alioth.debian.org/projects/lockdev/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "lockdev",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "lockdev"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.0.4-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "bdeaab41ee6a09d37bec0fd2df350f4a7354e540399f6f6edbc309611b095373"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "416356c037c60f2994d99d2f615704f1b5ff69080ba8c0b622b6d78b5083cf98"
+        }
+      ],
+      "purl": "pkg:rpm/lockdev@1.0.4-1",
+      "type": "library",
+      "version": "1.0.4-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
